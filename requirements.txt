@@ -1,0 +1,7 @@
+numpy==2.2.6
+pandas==2.3.0
+Pillow==10.1.0
+joblib==1.5.1
+shap==0.47.2
+matplotlib==3.10.3
+catboost==1.2.8
